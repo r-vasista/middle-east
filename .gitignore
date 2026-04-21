@@ -16,3 +16,4 @@ static/assets/videos/
 *.mp4
 db.sqlite3
 newsibleasia.sqlite3
+data.json
